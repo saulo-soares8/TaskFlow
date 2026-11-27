@@ -1,8 +1,8 @@
 <?php
 
 require_once __DIR__ . '/../../config/database.php';
-require_once __DIR__ . '/../../scr/helpers/response.php';
-require_once __DIR__ . '/../../scr/helpers/validate.php';
+require_once __DIR__ . '/../../src/helpers/response.php';
+require_once __DIR__ . '/../../src/helpers/validate.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     json_response(
